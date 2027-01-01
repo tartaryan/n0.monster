@@ -14,12 +14,12 @@ As of 27 December 2026:
 
 | | |
 |---|---|
-| **Here today** | The idea, the mission, the roadmap and the docs, open to read. There is nothing to install yet. |
+| **Here today** | The idea, the mission, the roadmap, the docs, and the first signed release with the installer. |
 | **Built, in testing before the first release** | Private chat with files. Group chat. Push-to-talk that also leaves a recording. Mail between people on the same server. Word search in the chats you have opened on your device. |
 | **Being built** | M0M, one place for your recordings, your files and a search through all of it. Skins. The new frame from the [Mission](./MISSION.md). |
 | **Coming** | A desktop app, your own server from 1 January 2027, and more in the [Roadmap](./ROADMAP.md). |
 
-The installer and the server configuration will be added here. The app itself will come as a ready, signed package, attached to each release. Its source code is not in this repository.
+The installer and the app come as a ready, signed package, attached to each release. The source code is not in this repository.
 
 ## Three parts
 
@@ -90,11 +90,8 @@ We say it plainly, so you know what to expect:
 | [SELF-HOST.md](./SELF-HOST.md) | the guide to running your own server, for the first release |
 | [CHANGELOG.md](./CHANGELOG.md) | what changed and when |
 
-## Licenses
+## License
 
-There are two, and they are different:
-
-- **The docs** in this repository, and the installer and the configuration when they are added: MIT. See [LICENSE](./LICENSE).
-- **The app package** in the releases: Business Source License 1.1. You can run it for your family on your own server. You may not offer it to other people as a hosted or managed service. The full text will be inside the package.
+N0 — the installer, the server, the app and these docs — is under the Business Source License 1.1, licensor 3T3R LLC. You can run it for free for yourself, your family, your community or your organization, on machines you own or rent. You may not offer it to other people as a hosted or managed service, or build a competing product on it, without a commercial license. Full text: [LICENSE](./LICENSE). The same text is inside every release package.
 
 Changes: [CHANGELOG.md](./CHANGELOG.md). Security reports: [SECURITY.md](./SECURITY.md).
