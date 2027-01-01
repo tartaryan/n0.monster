@@ -4,20 +4,19 @@
 
 **Build a clone of your messenger before they cut you off.**
 
-A private messenger for your family, on a server you own. From 1 January 2027, one command on a Linux machine sets it up, and the people you invite can write, talk and send mail to each other.
+A private messenger for your family, on a server you own. One command on a Linux machine sets it up, and the people you invite can write, talk and send mail to each other.
 
 [Manifest](./MANIFEST.md): why. [Mission](./MISSION.md): what it gives you. [Roadmap](./ROADMAP.md): what comes next.
 
 ## Where we are
 
-As of 27 December 2026:
+As of 1 January 2027, release vol.1.1:
 
 | | |
 |---|---|
-| **Here today** | The idea, the mission, the roadmap, the docs, and the first signed release with the installer. |
-| **Built, in testing before the first release** | Private chat with files. Group chat. Push-to-talk that also leaves a recording. Mail between people on the same server. Word search in the chats you have opened on your device. |
-| **Being built** | M0M, one place for your recordings, your files and a search through all of it. Skins. The new frame from the [Mission](./MISSION.md). |
-| **Coming** | A desktop app, your own server from 1 January 2027, and more in the [Roadmap](./ROADMAP.md). |
+| **Here today** | The signed release with the installer. Private chat with files. Group chat. Push-to-talk that also leaves a recording. Mail between people on the same server. Word search in the chats you have opened on your device. M0M, one place for your recordings and files. Passwords and keys kept encrypted on your device. Skins. |
+| **Being built** | Conversations between people on different N0 servers. Vietnamese and Filipino. |
+| **Coming** | A desktop app, and more in the [Roadmap](./ROADMAP.md). |
 
 The installer and the app come as a ready, signed package, attached to each release. The source code is not in this repository.
 
@@ -58,7 +57,7 @@ Ports, domains, every `klon` command, backups, updates and what to do when somet
 
 ## Who can read what
 
-This is how the first release will work:
+This is how it works:
 
 - Written messages, files and saved recordings between two people are end-to-end encrypted.
 - One exception: a text to someone who has not opened the app yet. Their keys do not exist, so your server can read it. Files and recordings are not sent until the keys are there.
