@@ -37,7 +37,7 @@ What this release does not promise is listed in the [README](./README.md#what-th
 - When GitHub does not answer, the installer and the updater try three other download addresses. The signature check is the same everywhere.
 - The install command shown after checkout is the N0 one.
 - On a phone, both corners of the top bar can be tapped again: people on the left, your account and memory on the right.
-- The left drawer has the same name on a phone and on a computer.
+- Holding a finger on the empty background no longer opens an old menu. New chats start from the bottom drawer.
 - On a wide screen the server name no longer sits under the top bar, and the filters stay in place.
 - The screen shows only the ports that work in this version: INT3RCOM, USB and HDMI.
 - When outgoing mail is off, the app says again that mail inside your server works as usual.
