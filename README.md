@@ -15,7 +15,7 @@ As of 1 January 2027, release vol.1.1:
 | | |
 |---|---|
 | **Here today** | The signed release with the installer. Private chat with files. Group chat. Push-to-talk that also leaves a recording. Mail between people on the same server. Word search in the chats you have opened on your device. M0M, one place for your recordings and files. Passwords and keys kept encrypted on your device. Skins. |
-| **Being built** | Conversations between people on different N0 servers. Vietnamese and Filipino. |
+| **Being built** | Conversations between people on different N0 servers. |
 | **Coming** | A desktop app, and more in the [Roadmap](./ROADMAP.md). |
 
 The installer and the app come as a ready, signed package, attached to each release. The source code is not in this repository.
