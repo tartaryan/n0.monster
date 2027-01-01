@@ -30,7 +30,7 @@ What this release does not promise is listed in the [README](./README.md#what-th
 
 ## 1 January 2027: N0 vol.1.1
 
-- More of the app is translated, including German, Polish, French, Arabic, Hindi, Chinese, Japanese, Italian and Hebrew.
+- More of the app is translated, including German, Polish, French, Arabic, Hindi, Chinese, Japanese, Italian, Hebrew, Vietnamese and Filipino.
 - Keys: passwords, tokens and keys kept encrypted on your device.
 - The version has a name: the footer of the right drawer says vol.1.1.
 - The sample people on the signed-out page no longer mention another product.
@@ -38,6 +38,7 @@ What this release does not promise is listed in the [README](./README.md#what-th
 - The install command shown after checkout is the N0 one.
 - On a phone, both corners of the top bar can be tapped again: people on the left, your account and memory on the right.
 - Holding a finger on the empty background no longer opens an old menu. New chats start from the bottom drawer.
+- After an update, the browser always opens the new version. Before, it could keep the old page and show it without its look.
 - On a wide screen the server name no longer sits under the top bar, and the filters stay in place.
 - The screen shows only the ports that work in this version: INT3RCOM, USB and HDMI.
 - When outgoing mail is off, the app says again that mail inside your server works as usual.
